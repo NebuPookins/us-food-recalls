@@ -2950,4 +2950,33 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100191
         publisher: FDA
         accessed: 2026-11-27
+  - id: 2026-11-25-bioquad-llc-osteodenx-dietary-supplement-c
+    date: 2026-11-25
+    title: OsteoDenx dietary supplement capsules contain undeclared milk
+    summary:
+      - milk
+    recalling_firm: BioQuad LLC
+    agency: FDA
+    hazards:
+      - undeclared-allergen
+    classification: I
+    products:
+      - name: OsteoDenx dietary supplement capsules
+        codes:
+          - 8 57294 00722 8
+          - 8 57294 00734 1
+          - 8 57294 00725 9
+          - 8 57294 00724 2
+          - LOT#0524100
+          - LOT#0625041
+    distribution: Nationwide (distributed to 415 domestic customers, including direct‑to‑consumer sales, distributors, and one dental clinic)
+    note: BioQuad LLC is recalling OsteoDenx dietary supplement capsules because they contain undeclared milk, an allergen not listed on the label. The product was sold in 30‑capsule and 60‑capsule blister packs and distributed nationwide to consumers and a dental clinic. Consumers who purchased these supplements should stop using them and return them to the place of purchase or contact the firm for a refund.
+    citations:
+      - title: Bone and joint health supplement recall gets FDA’s highest risk level
+        url: https://www.msn.com/en-us/news/other/bone-and-joint-health-supplement-recall-gets-fda-s-highest-risk-level/ar-AA2idvmY
+        publisher: The Healthy @Reader's Digest
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100351
+        publisher: FDA
+        accessed: 2026-12-04
 
