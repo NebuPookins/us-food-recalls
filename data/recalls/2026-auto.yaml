@@ -2979,4 +2979,45 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100351
         publisher: FDA
         accessed: 2026-12-04
+  - id: 2026-11-25-la-fiesta-food-products-llc-duritos-ruedas-wheels-net-wt-8
+    date: 2026-11-25
+    title: Duritos Ruedas (Wheels) contains undeclared FD&C Yellow 6
+    summary:
+      - snack
+    recalling_firm: La Fiesta Food Products, LLC
+    agency: FDA
+    hazards:
+      - mislabeling
+    classification: II
+    products:
+      - name: Duritos Ruedas (Wheels)
+        codes:
+          - "UPC: 032327008902"
+          - "Lot code: 27123"
+          - "Lot code: 28035"
+          - "Lot code: 28074"
+          - "Lot code: 28011"
+          - "Lot code: 28042"
+          - "Lot code: 28082"
+          - "Lot code: 28014"
+          - "Lot code: 28043"
+          - "Lot code: 28084"
+          - "Lot code: 28015"
+          - "Lot code: 28051"
+          - "Lot code: 28101"
+          - "Lot code: 28023"
+          - "Lot code: 28054"
+          - "Lot code: 28103"
+          - "Lot code: 28032"
+          - "Lot code: 28063"
+          - "Lot code: 28103"
+          - "Lot code: 28033"
+          - "Lot code: 28071"
+    distribution: Nationwide to 56 unique customers
+    note: La Fiesta Food Products, LLC is recalling its Duritos Ruedas (Wheels) snack because it was produced with undeclared FD&C Yellow 6, a synthetic color additive. The product was distributed nationwide to 56 customers, affecting over 51,000 units. Consumers should stop using the product and return it to the place of purchase for a full refund or contact the company for disposal instructions.
+    citations:
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100334
+        publisher: FDA
+        accessed: 2026-12-05
 
