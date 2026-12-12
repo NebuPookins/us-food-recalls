@@ -3020,4 +3020,31 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100334
         publisher: FDA
         accessed: 2026-12-05
+  - id: 2026-12-02-republic-of-tea-the-republic-of-tea-decaf-comf
+    date: 2026-12-02
+    title: Republic of Tea Decaf Comfort and Joy Holiday Spice Blend recalled for mislabeling (herbal tea instead of listed blend)
+    summary:
+      - tea
+    recalling_firm: Republic of Tea
+    agency: FDA
+    hazards:
+      - mislabeling
+    classification: II
+    products:
+      - name: Republic of Tea Decaf Comfort and Joy Holiday Spice Blend
+        brand: Republic of Tea
+        codes:
+          - Lot code 07142026
+          - Best If Used By Jul 14 2028
+          - UPC 742676401100
+    distribution: Nationwide and Canada
+    note: The Republic of Tea is recalling 5,224 tins of its Decaf Comfort and Joy Holiday Spice Blend because the packaging may contain a different herbal tea blend than the one listed on the label. The mislabeling means the ingredient statement does not accurately describe the product inside, which includes hibiscus, cinnamon, ginger, and other herbs. Consumers should not consume the product and should return it to the place of purchase for a refund or contact the company for further instructions.
+    citations:
+      - title: "Tea Recall: FDA Names Error Behind Nationwide Removal of 260,000 Tea Bags"
+        url: https://www.yahoo.com/news/us/articles/tea-recall-fda-names-error-205610001.html
+        publisher: Yahoo
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100384
+        publisher: FDA
+        accessed: 2026-12-12
 
