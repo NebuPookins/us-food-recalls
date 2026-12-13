@@ -3047,4 +3047,27 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100384
         publisher: FDA
         accessed: 2026-12-12
+  - id: 2026-12-02-ethel-s-bakery-llc-ethel-s-baking-company-pecan-d
+    date: 2026-12-02
+    title: Ethel's Baking Company Pecan Dandy Dessert Bars contain undeclared soy
+    summary:
+      - dessert bars
+    recalling_firm: Ethel's Bakery, LLC
+    agency: FDA
+    hazards:
+      - undeclared-allergen
+    classification: II
+    products:
+      - name: Ethel's Baking Company Pecan Dandy Dessert Bars
+        brand: Ethel's Baking Company
+        codes:
+          - UPC 850054166005
+          - 26-259
+    distribution: Distributed to retail stores in 27 states including AR, AZ, CA, CO, CT, FL, GA, HI, IL, IN, KY, MI, MN, MO, NC, NE, NH, NJ, NV, NY, OH, OK, PA, TX, UT, WI, WY
+    note: Ethel's Bakery, LLC is recalling its Pecan Dandy Dessert Bars because the product was found to contain soy lecithin that is not listed on the label. Soy is a major allergen and could cause reactions in consumers with soy allergy. The bars were distributed to retail stores in 27 states. Consumers who have purchased the product should not eat it and may return it to the place of purchase for a refund.
+    citations:
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100385
+        publisher: FDA
+        accessed: 2026-12-13
 
