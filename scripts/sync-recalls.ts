@@ -47,6 +47,7 @@ import {
   findDuplicate,
   type DuplicateMatch,
 } from './dedupe.ts';
+import { mergeOpenfdaEvents, type OpenfdaItem } from './openfda.ts';
 
 const DRY_RUN = process.argv.includes('--dry-run');
 const ROOT = join(DATA_DIR, '..', '..');
@@ -152,20 +153,6 @@ type SourceRecord = {
   citationUrl?: string; // a machine-readable https link to the record
 };
 
-type OpenfdaItem = {
-  event_id?: string;
-  report_date?: string;
-  recall_initiation_date?: string;
-  recalling_firm?: string;
-  product_description?: string;
-  reason_for_recall?: string;
-  distribution_pattern?: string;
-  classification?: string;
-  code_info?: string;
-  more_code_info?: string;
-  product_quantity?: string;
-};
-
 function openfdaToRecord(r: OpenfdaItem): SourceRecord {
   const eventId = str(r.event_id);
   const date = normalizeDate(str(r.report_date)) || normalizeDate(str(r.recall_initiation_date));
@@ -185,7 +172,7 @@ function openfdaToRecord(r: OpenfdaItem): SourceRecord {
 }
 
 async function fetchOpenfda(from: string, to: string): Promise<SourceRecord[]> {
-  const out: SourceRecord[] = [];
+  const rows: OpenfdaItem[] = [];
   let skip = 0;
   while (true) {
     const params = new URLSearchParams({
@@ -199,12 +186,13 @@ async function fetchOpenfda(from: string, to: string): Promise<SourceRecord[]> {
     if (!res.ok) throw new Error(`openFDA HTTP ${res.status}`);
     const body = (await res.json()) as { meta?: { results?: { total?: number } }; results?: OpenfdaItem[] };
     const items = body.results ?? [];
-    out.push(...items.map(openfdaToRecord));
-    const total = body.meta?.results?.total ?? out.length;
+    rows.push(...items);
+    const total = body.meta?.results?.total ?? rows.length;
     skip += items.length;
     if (items.length === 0 || skip >= total) break;
   }
-  return out;
+  // One row per product; merge them so each recall event is one record.
+  return mergeOpenfdaEvents(rows).map(openfdaToRecord);
 }
 
 /**
@@ -513,6 +501,29 @@ async function postGroqWithRetry(key: string, payload: object, recKey: string): 
   }
 }
 
+// A merged many-SKU openFDA event can list hundreds of products, lot codes and
+// distribution patterns; cap the free text in the prompt (only) to stay inside
+// Groq's free-tier token budget. The record itself stays complete for duplicate
+// detection and merging.
+const MAX_PROMPT_FIELD_CHARS = 4000;
+
+function capped(s: string): string {
+  if (s.length <= MAX_PROMPT_FIELD_CHARS) return s;
+  // Drop a high surrogate left dangling by the cut.
+  return `${s.slice(0, MAX_PROMPT_FIELD_CHARS - 1).replace(/[\uD800-\uDBFF]$/, '')}…`;
+}
+
+function promptView(rec: SourceRecord): SourceRecord {
+  return {
+    ...rec,
+    product: capped(rec.product),
+    reason: capped(rec.reason),
+    distribution: capped(rec.distribution),
+    codes: capped(rec.codes),
+    quantity: capped(rec.quantity),
+  };
+}
+
 async function groqDraft(
   rec: SourceRecord,
   used: Set<string>,
@@ -523,7 +534,7 @@ async function groqDraft(
 
   const base: { role: 'system' | 'user'; content: string }[] = [
     { role: 'system', content: SYSTEM_PROMPT },
-    { role: 'user', content: JSON.stringify(rec, null, 2) },
+    { role: 'user', content: JSON.stringify(promptView(rec), null, 2) },
   ];
   let nudge: { role: 'user'; content: string } | undefined;
 
