@@ -3070,4 +3070,29 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100385
         publisher: FDA
         accessed: 2026-12-13
+  - id: 2026-12-09-advanced-nutritional-supplemen-united-nutra-superior-formulat
+    date: 2026-12-09
+    title: United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder contains undeclared DMAA
+    summary:
+      - preworkout
+    recalling_firm: Advanced Nutritional Supplements LLC
+    agency: FDA
+    hazards:
+      - mislabeling
+    products:
+      - name: United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 g
+        brand: United Nutra
+        codes:
+          - Lot 55R40
+          - UPC 725272730843
+    distribution: Nationwide via internet sales and retail store
+    note: Advanced Nutritional Supplements LLC is recalling 606 units of its United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder because the product contains the stimulant 1,4-dimethylamylamine (DMAA) that was not listed on the label. The undeclared ingredient poses a health risk, especially for consumers with cardiovascular conditions. The recall covers all units sold nationwide through the company’s website and its retail location. Consumers should stop using the product and return it to the place of purchase for a full refund.
+    citations:
+      - title: FDA announces pre-workout dietary supplement recalled due to safety concerns
+        url: https://www.msn.com/en-us/news/other/fda-announces-pre-workout-dietary-supplement-recalled-due-to-safety-concerns/ar-AA2izoBd
+        publisher: WSB Radio
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100437
+        publisher: FDA
+        accessed: 2026-12-15
 
