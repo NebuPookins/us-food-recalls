@@ -299,6 +299,9 @@ function saveSeen(state: SeenState): void {
 
 // ---------------------------------------------------------------- drafting
 
+// The hazard and classification lists are interpolated from the schema so the
+// prompt can't drift from DraftSchema: a value missing here is one the model never
+// picks, silently mis-tagging those recalls (e.g. Cyclospora as "other").
 const SYSTEM_PROMPT = `You curate entries for a hand-maintained timeline of SIGNIFICANT United States
 food safety alerts (nationwide or multi-state distribution, notable firms or products, or
 alerts with reported illnesses). You receive one raw recall report as JSON and must return strict JSON.
@@ -315,13 +318,12 @@ When "include": true, produce a "draft" object with these fields:
   shopper would recognise it, not the firm name, and state the hazard/defect.
 - summary: an array of 1-2 lowercase food labels, e.g. ["spinach"]; omit the field when no label fits.
 - recalling_firm: the firm name (omit if unknown).
-- hazards: an array of one or more of: listeria, salmonella, e-coli, botulism, hepatitis-a,
-  norovirus, undeclared-allergen, foreign-material, chemical-contamination,
-  processing-defect, mislabeling, other. Map from reason_for_recall ("undeclared egg" ->
-  undeclared-allergen, "Salmonella" -> salmonella, "glass" -> foreign-material, "produced
-  without inspection" -> processing-defect). List more than one only when the report names
+- hazards: an array of one or more of: ${HAZARDS.join(', ')}.
+  Map from reason_for_recall ("undeclared egg" -> undeclared-allergen, "Salmonella" ->
+  salmonella, "Cyclospora" -> cyclospora, "glass" -> foreign-material, "produced without
+  inspection" -> processing-defect). List more than one only when the report names
   more than one hazard, e.g. ["e-coli", "salmonella"].
-- classification: exactly "I", "II", or "III"; OMIT the field entirely if the source says
+- classification: exactly one of ${CLASSIFICATIONS.map((c) => `"${c}"`).join(', ')}; OMIT the field entirely if the source says
   "Not Yet Classified", "Public Health Alert", or has no classification.
 - products: an array of { name, brand?, codes? }. name is the product as a shopper would
   recognise it on the shelf; codes is an array of strings from code_info (UPCs, best-by
