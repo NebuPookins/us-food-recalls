@@ -3095,4 +3095,31 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100437
         publisher: FDA
         accessed: 2026-12-15
+  - id: 2026-12-09-the-h-t-hackney-company-fresh-location-edible-peanut-b
+    date: 2026-12-09
+    title: Fresh Location Edible Peanut Butter Cookie Dough Bites recalled for potential metal shavings
+    summary:
+      - peanut butter
+    recalling_firm: The H.T. Hackney Company
+    agency: FDA
+    hazards:
+      - foreign-material
+    classification: II
+    products:
+      - name: Fresh Location Edible Peanut Butter Cookie Dough Bites
+        brand: Fresh Location
+        codes:
+          - UPC 850036694694
+          - Fresh by 11/13/26
+          - Fresh by 12/31/26
+    distribution: Michigan, Illinois, Kentucky, Missouri
+    note: The H.T. Hackney Company is recalling 1,763 cups of Fresh Location Edible Peanut Butter Cookie Dough Bites because a foreign object, possibly metal shavings, may be present. The product was distributed to stores in Michigan, Illinois, Kentucky, and Missouri. Consumers should stop using the product and return it to the place of purchase for a full refund or contact the company for further instructions.
+    citations:
+      - title: Class 2 FDA Recall For 1,763 Cookie Dough Cups
+        url: https://www.ntd.com/class-2-fda-recall-for-1763-cookie-dough-cups_1189189.html
+        publisher: NTD News
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100394
+        publisher: FDA
+        accessed: 2026-12-17
 
