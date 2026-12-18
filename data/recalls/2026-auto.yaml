@@ -3122,4 +3122,27 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100394
         publisher: FDA
         accessed: 2026-12-17
+  - id: 2026-12-09-simplot-global-food-llc-simplot-simple-goodness-whole
+    date: 2026-12-09
+    title: Simplot Whole Edamame contains pesticide residues (chlorfenapyr, lufenuron)
+    summary:
+      - edamame
+    recalling_firm: SIMPLOT GLOBAL FOOD LLC
+    agency: FDA
+    hazards:
+      - chemical-contamination
+    classification: III
+    products:
+      - name: Simplot Simple Goodness Whole Edamame
+        brand: Simplot
+        codes:
+          - "UPC: 071179003239"
+          - "Lot: 977 OCT 17 25 01"
+    distribution: Multi‑state distribution through 27 distributors in AL, FL, GA, NC, OK, SC, TN, and TX
+    note: Simplot Global Food LLC is recalling its frozen Whole Edamame sold to institutional and food‑service customers because testing found pesticide residues of chlorfenapyr and lufenuron above legal limits. The product was packaged in 40‑oz poly bags and distributed in 3,145 cases to 27 distributors across eight states. Consumers should discard any affected product and may contact the company for a refund or replacement.
+    citations:
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100386
+        publisher: FDA
+        accessed: 2026-12-18
 
