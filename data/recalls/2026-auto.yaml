@@ -3145,4 +3145,37 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100386
         publisher: FDA
         accessed: 2026-12-18
+  - id: 2026-12-02-aldi-inc-priano-protein-carbonara-torte
+    date: 2026-12-02
+    title: Priano Protein Tortelloni recalled for possible botulism risk
+    summary:
+      - pasta
+    recalling_firm: ALDI INC.
+    agency: FDA
+    hazards:
+      - botulism
+    classification: II
+    products:
+      - name: Priano Protein Carbonara Tortelloni, 9 oz.
+        brand: Priano Protein
+        codes:
+          - GTIN 4069366427872
+          - T9101926
+          - Best if Used By 12/18/2026
+      - name: Priano Protein Herb & Cheese Tortelloni, 9 oz.
+        brand: Priano Protein
+        codes:
+          - GTIN 4069366428190
+          - T9101926
+          - Best if Used By 12/18/2026
+    distribution: Select ALDI stores in Alabama, Georgia, North Carolina and South Carolina
+    note: The recalled Priano Protein Carbonara and Herb & Cheese Tortelloni were sold at select ALDI locations in four southeastern states. The products may have been exposed to temperatures that allow growth of Clostridium botulinum, creating a risk of botulism. Consumers should stop using the product and return it to the store for a full refund or contact ALDI for further instructions.
+    citations:
+      - title: FDA Announces Recall of Popular Aldi Pasta in 4 States
+        url: https://www.yahoo.com/news/us/articles/fda-announces-recall-popular-aldi-165104761.html
+        publisher: Yahoo
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100383
+        publisher: FDA
+        accessed: 2026-12-19
 
