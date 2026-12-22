@@ -3178,4 +3178,31 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100383
         publisher: FDA
         accessed: 2026-12-19
+  - id: 2026-12-16-abdallah-incorporated-chocolate-fudge-abdallah-candi
+    date: 2026-12-16
+    title: Chocolate Fudge contains undeclared walnuts
+    summary:
+      - chocolate
+    recalling_firm: Abdallah Incorporated
+    agency: FDA
+    hazards:
+      - undeclared-allergen
+    classification: II
+    products:
+      - name: Chocolate Fudge
+        brand: Abdallah Candies
+        codes:
+          - UPC 7 66684-00635 5
+          - Lot 0BE1
+          - "Sell By: 05/22/2027"
+    distribution: AZ, CA, CO, CT, FL, KS, MN, MI, MO, ND, NH, NY, OK, TX, WY
+    note: Abdallah Incorporated is recalling 136 tubs of its Chocolate Fudge because the product may contain undeclared walnuts, an allergen not listed on the label. The recall covers distribution in multiple states across the U.S. Consumers who purchased this product should stop using it immediately and return it to the place of purchase for a refund or contact the company for further instructions.
+    citations:
+      - title: Eating this chocolate fudge could be deadly for some; recall issued
+        url: https://www.latimes.com/california/story/2026-12-02/abdallah-candies-chocolate-fudge-recall
+        publisher: Los Angeles Times
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100476
+        publisher: FDA
+        accessed: 2026-12-22
 
