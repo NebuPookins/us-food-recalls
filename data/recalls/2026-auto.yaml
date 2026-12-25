@@ -3205,4 +3205,105 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100476
         publisher: FDA
         accessed: 2026-12-22
+  - id: 2026-12-16-huel-inc-huel-unflavored-and-unsweetene
+    date: 2026-12-16
+    title: Huel nutritionally complete powdered food recalled for wheat cross-contact contamination
+    summary:
+      - meal replacement
+    recalling_firm: HUEL INC
+    agency: FDA
+    hazards:
+      - undeclared-allergen
+    classification: II
+    products:
+      - name: Huel Unflavored and Unsweetened nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298123"
+          - MK6201
+          - MK6238
+      - name: Huel Salted Caramel Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298130"
+          - MK6188
+          - MK6236
+      - name: Huel Essential Vanilla Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925290455"
+          - HB5227
+          - HB5311
+          - HB6110
+          - MK6142
+          - MK6146
+          - MK6239
+          - HB5314
+      - name: Huel Essential Chocolate Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925290479"
+          - HB5230
+          - HB5322
+          - HB5323
+          - HB6121
+          - MK6140
+          - MK6240
+          - MK6141
+          - HB6124
+      - name: Huel Berry Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298093"
+          - MK6233
+      - name: Huel Coffee Caramel Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298116"
+          - MK6226
+          - MK6229
+      - name: Huel Chocolate Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298086"
+          - MK6190
+          - MK6231
+      - name: Huel Mint Chocolate Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298109"
+          - MK6230
+      - name: Huel Vanilla Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298055"
+          - MK6187
+          - MK6236
+      - name: Huel Cinnamon Roll Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298147"
+          - MK6230
+      - name: Huel Banana Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298079"
+          - MK6229
+      - name: Huel Original Flavor nutritionally complete powdered food
+        brand: Huel
+        codes:
+          - "5060925298062"
+          - MK6201
+          - MK6202
+          - MK6238
+    distribution: United States via website orders
+    note: Huel is recalling multiple flavors of its nutritionally complete powdered food because of possible wheat cross-contact, which could affect consumers with wheat allergies. The products were sold online and shipped throughout the United States. Consumers who purchased the recalled items should stop using them and contact Huel for a refund or replacement. For more information, visit the FDA recall notice or the company's website.
+    citations:
+      - title: 37,000 Bags of Popular Protein Shake Mix Recalled Over Contamination Concerns
+        url: https://www.wideopencountry.com/37000-bags-of-popular-protein-shake-mix-recalled-over-contamination-concerns/
+        publisher: Wide Open Country
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100482
+        publisher: FDA
+        accessed: 2026-12-25
 
