@@ -3306,4 +3306,34 @@ recalls:
         url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100482
         publisher: FDA
         accessed: 2026-12-25
+  - id: 2026-12-16-freshpoint-central-florida-inc-item-010851-1-40-ct-created-fr
+    date: 2026-12-16
+    title: Breakfast Sandwiches recalled for possible Listeria contamination
+    summary:
+      - breakfast sandwich
+    recalling_firm: FRESHPOINT CENTRAL FLORIDA, INC.
+    agency: FDA
+    hazards:
+      - listeria
+    classification: I
+    products:
+      - name: Breakfast Sandwich Sausage Egg
+        codes:
+          - Best by 3/25
+      - name: Breakfast Sandwich Bacon Egg
+        codes:
+          - Best by 3/25
+      - name: Breakfast Sandwich Ham Egg
+        codes:
+          - Best by 3/25
+      - name: Breakfast Sandwich Homestyle Chicken
+        codes:
+          - Best by 3/25
+    distribution: Florida, Tennessee, and Georgia
+    note: The recalled items were produced using biscuits that had previously been recalled because they might be contaminated with Listeria monocytogenes. The affected products include several varieties of 40‑count breakfast sandwiches and single‑serve chicken sandwiches. Consumers who purchased these sandwiches should discard them or return them to the place of purchase. No illnesses have been reported as of the announcement date.
+    citations:
+      - title: FDA recall record
+        url: https://api.fda.gov/food/enforcement.json?search=event_id%3A100424
+        publisher: FDA
+        accessed: 2026-12-27
 
